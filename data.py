@@ -28,3 +28,9 @@ ADDRESS_INFO = {
     "zip_code": "29803",
     "mobile_number": "8005555309"
 }
+CONTACT_US_FORM = {
+    "name": "John Smith",
+    "email": "johnnysmith@test.com",
+    "subject": "Testing Subject Line",
+    "message": "Testing Message Line",
+}

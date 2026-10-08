@@ -12,6 +12,7 @@ class HomePage:
     LOGGED_IN_USER_LOCATOR = (By.XPATH , '//a[contains(., "Logged in as")]')
     DELETE_ACCOUNT_LINK_LOCATOR = (By.LINK_TEXT, 'Delete Account')
     LOGOUT_LOCATOR = (By.LINK_TEXT, 'Logout')
+    CONTACT_US_LINK_LOCATOR = (By.LINK_TEXT, 'Contact us')
 
     def __init__(self, driver):
         self.driver = driver
@@ -48,3 +49,6 @@ class HomePage:
 
     def click_logout_user(self):
         self.driver.find_element(*self.LOGOUT_LOCATOR).click()
+
+    def click_contact_us(self):
+        self.driver.find_element(*self.CONTACT_US_LINK_LOCATOR).click()

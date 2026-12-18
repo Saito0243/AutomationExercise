@@ -13,6 +13,7 @@ class HomePage:
     DELETE_ACCOUNT_LINK_LOCATOR = (By.LINK_TEXT, 'Delete Account')
     LOGOUT_LOCATOR = (By.LINK_TEXT, 'Logout')
     CONTACT_US_LINK_LOCATOR = (By.LINK_TEXT, 'Contact us')
+    TEST_CASES_LINK_LOCATOR = (By.LINK_TEXT, 'Test Cases')
 
     def __init__(self, driver):
         self.driver = driver
@@ -52,3 +53,6 @@ class HomePage:
 
     def click_contact_us(self):
         self.driver.find_element(*self.CONTACT_US_LINK_LOCATOR).click()
+
+    def click_test_cases(self):
+        self.driver.find_element(*self.TEST_CASES_LINK_LOCATOR).click()
